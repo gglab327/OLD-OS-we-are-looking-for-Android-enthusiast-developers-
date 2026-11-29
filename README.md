@@ -2,6 +2,8 @@
 
 **Status: Planning / early development**
 
+Languages: [English](README.en.md) | [Русский](README.md)
+
 OLD OS is a community project exploring the revival and continued development of Android 4.4 KitKat, with an original interface and carefully documented device-compatibility work.
 
 ## Current status
